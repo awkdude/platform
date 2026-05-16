@@ -1,0 +1,3 @@
+[x] Implement blit_ex
+[x] Compact window_init, create_window, show_window into platform_init
+[ ] change blit_to_window() api to show()

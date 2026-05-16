@@ -1,0 +1,1 @@
+For the life of me, I cannot figure out why XShmPutImage doesn't work for this lib, but works in an example program! I've wasted so many hours of my life trying.
